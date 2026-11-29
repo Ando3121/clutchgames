@@ -1,0 +1,40 @@
+{
+  "sport": "nba",
+  "date": "2026-11-28",
+  "games": [
+    {
+      "id": 21718204,
+      "datetime": "2026-11-28T22:00:00.000Z",
+      "date": "2026-11-28",
+      "away": "Orlando Magic",
+      "away_abbr": "ORL",
+      "away_score": 116,
+      "home": "Washington Wizards",
+      "home_abbr": "WAS",
+      "home_score": 91,
+      "winner": "Orlando Magic",
+      "loser": "Washington Wizards",
+      "margin": 25,
+      "closeness": 1,
+      "rating": "Blowout",
+      "dots": "\u25cf\u25cb\u25cb\u25cb\u25cb"
+    },
+    {
+      "id": 21718205,
+      "datetime": "2026-11-28T23:00:00.000Z",
+      "date": "2026-11-28",
+      "away": "Brooklyn Nets",
+      "away_abbr": "BKN",
+      "away_score": 118,
+      "home": "Charlotte Hornets",
+      "home_abbr": "CHA",
+      "home_score": 116,
+      "winner": "Brooklyn Nets",
+      "loser": "Charlotte Hornets",
+      "margin": 2,
+      "closeness": 5,
+      "rating": "Thriller",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cf"
+    }
+  ]
+}
