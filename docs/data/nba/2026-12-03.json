@@ -1,0 +1,57 @@
+{
+  "sport": "nba",
+  "date": "2026-12-03",
+  "games": [
+    {
+      "id": 21718245,
+      "datetime": "2026-12-04T00:30:00.000Z",
+      "date": "2026-12-03",
+      "away": "Washington Wizards",
+      "away_abbr": "WAS",
+      "away_score": 121,
+      "home": "Miami Heat",
+      "home_abbr": "MIA",
+      "home_score": 125,
+      "winner": "Miami Heat",
+      "loser": "Washington Wizards",
+      "margin": 4,
+      "closeness": 5,
+      "rating": "Thriller",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cf"
+    },
+    {
+      "id": 21718246,
+      "datetime": "2026-12-04T01:00:00.000Z",
+      "date": "2026-12-03",
+      "away": "Cleveland Cavaliers",
+      "away_abbr": "CLE",
+      "away_score": 116,
+      "home": "Chicago Bulls",
+      "home_abbr": "CHI",
+      "home_score": 104,
+      "winner": "Cleveland Cavaliers",
+      "loser": "Chicago Bulls",
+      "margin": 12,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    },
+    {
+      "id": 21718248,
+      "datetime": "2026-12-04T03:00:00.000Z",
+      "date": "2026-12-03",
+      "away": "Utah Jazz",
+      "away_abbr": "UTA",
+      "away_score": 109,
+      "home": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "home_score": 118,
+      "winner": "Portland Trail Blazers",
+      "loser": "Utah Jazz",
+      "margin": 9,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    }
+  ]
+}
