@@ -1,0 +1,23 @@
+{
+  "sport": "nba",
+  "date": "2026-12-04",
+  "games": [
+    {
+      "id": 24974479,
+      "datetime": "2026-12-05T00:00:00.000Z",
+      "date": "2026-12-04",
+      "away": "Philadelphia 76ers",
+      "away_abbr": "PHI",
+      "away_score": 98,
+      "home": "Atlanta Hawks",
+      "home_abbr": "ATL",
+      "home_score": 107,
+      "winner": "Atlanta Hawks",
+      "loser": "Philadelphia 76ers",
+      "margin": 9,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    }
+  ]
+}
