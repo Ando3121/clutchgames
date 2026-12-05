@@ -18,6 +18,23 @@
       "closeness": 3,
       "rating": "Some drama",
       "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    },
+    {
+      "id": 24974480,
+      "datetime": "2026-12-05T02:30:00.000Z",
+      "date": "2026-12-04",
+      "away": "San Antonio Spurs",
+      "away_abbr": "SAS",
+      "away_score": 129,
+      "home": "Dallas Mavericks",
+      "home_abbr": "DAL",
+      "home_score": 122,
+      "winner": "San Antonio Spurs",
+      "loser": "Dallas Mavericks",
+      "margin": 7,
+      "closeness": 4,
+      "rating": "Competitive",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cb"
     }
   ]
 }
