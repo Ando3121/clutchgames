@@ -1,0 +1,40 @@
+{
+  "sport": "nba",
+  "date": "2026-12-05",
+  "games": [
+    {
+      "id": 24974481,
+      "datetime": "2026-12-06T00:30:00.000Z",
+      "date": "2026-12-05",
+      "away": "Boston Celtics",
+      "away_abbr": "BOS",
+      "away_score": 117,
+      "home": "Detroit Pistons",
+      "home_abbr": "DET",
+      "home_score": 103,
+      "winner": "Boston Celtics",
+      "loser": "Detroit Pistons",
+      "margin": 14,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    },
+    {
+      "id": 24974482,
+      "datetime": "2026-12-06T03:00:00.000Z",
+      "date": "2026-12-05",
+      "away": "Memphis Grizzlies",
+      "away_abbr": "MEM",
+      "away_score": 102,
+      "home": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "home_score": 88,
+      "winner": "Memphis Grizzlies",
+      "loser": "Portland Trail Blazers",
+      "margin": 14,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    }
+  ]
+}
