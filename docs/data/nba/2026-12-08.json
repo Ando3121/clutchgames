@@ -1,0 +1,40 @@
+{
+  "sport": "nba",
+  "date": "2026-12-08",
+  "games": [
+    {
+      "id": 25173183,
+      "datetime": "2026-12-09T00:00:00.000Z",
+      "date": "2026-12-08",
+      "away": "Boston Celtics",
+      "away_abbr": "BOS",
+      "away_score": 111,
+      "home": "Atlanta Hawks",
+      "home_abbr": "ATL",
+      "home_score": 97,
+      "winner": "Boston Celtics",
+      "loser": "Atlanta Hawks",
+      "margin": 14,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    },
+    {
+      "id": 25175305,
+      "datetime": "2026-12-09T02:30:00.000Z",
+      "date": "2026-12-08",
+      "away": "San Antonio Spurs",
+      "away_abbr": "SAS",
+      "away_score": 109,
+      "home": "Memphis Grizzlies",
+      "home_abbr": "MEM",
+      "home_score": 91,
+      "winner": "San Antonio Spurs",
+      "loser": "Memphis Grizzlies",
+      "margin": 18,
+      "closeness": 2,
+      "rating": "Not close",
+      "dots": "\u25cf\u25cf\u25cb\u25cb\u25cb"
+    }
+  ]
+}
