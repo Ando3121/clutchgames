@@ -1,0 +1,23 @@
+{
+  "sport": "nba",
+  "date": "2026-12-11",
+  "games": [
+    {
+      "id": 25248214,
+      "datetime": "2026-12-12T01:00:00.000Z",
+      "date": "2026-12-11",
+      "away": "San Antonio Spurs",
+      "away_abbr": "SAS",
+      "away_score": 84,
+      "home": "Boston Celtics",
+      "home_abbr": "BOS",
+      "home_score": 94,
+      "winner": "Boston Celtics",
+      "loser": "San Antonio Spurs",
+      "margin": 10,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    }
+  ]
+}
