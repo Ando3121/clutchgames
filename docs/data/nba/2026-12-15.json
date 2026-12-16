@@ -1,0 +1,40 @@
+{
+  "sport": "nba",
+  "date": "2026-12-15",
+  "games": [
+    {
+      "id": 21718275,
+      "datetime": "2026-12-16T01:00:00.000Z",
+      "date": "2026-12-15",
+      "away": "San Antonio Spurs",
+      "away_abbr": "SAS",
+      "away_score": 117,
+      "home": "Cleveland Cavaliers",
+      "home_abbr": "CLE",
+      "home_score": 113,
+      "winner": "San Antonio Spurs",
+      "loser": "Cleveland Cavaliers",
+      "margin": 4,
+      "closeness": 5,
+      "rating": "Thriller",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cf"
+    },
+    {
+      "id": 21718276,
+      "datetime": "2026-12-16T04:00:00.000Z",
+      "date": "2026-12-15",
+      "away": "Denver Nuggets",
+      "away_abbr": "DEN",
+      "away_score": 120,
+      "home": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "home_score": 111,
+      "winner": "Denver Nuggets",
+      "loser": "Portland Trail Blazers",
+      "margin": 9,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    }
+  ]
+}
