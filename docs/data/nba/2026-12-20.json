@@ -1,0 +1,57 @@
+{
+  "sport": "nba",
+  "date": "2026-12-20",
+  "games": [
+    {
+      "id": 21718311,
+      "datetime": "2026-12-20T20:00:00.000Z",
+      "date": "2026-12-20",
+      "away": "Washington Wizards",
+      "away_abbr": "WAS",
+      "away_score": 102,
+      "home": "Brooklyn Nets",
+      "home_abbr": "BKN",
+      "home_score": 105,
+      "winner": "Brooklyn Nets",
+      "loser": "Washington Wizards",
+      "margin": 3,
+      "closeness": 5,
+      "rating": "Thriller",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cf"
+    },
+    {
+      "id": 21718312,
+      "datetime": "2026-12-20T20:30:00.000Z",
+      "date": "2026-12-20",
+      "away": "Houston Rockets",
+      "away_abbr": "HOU",
+      "away_score": 106,
+      "home": "Toronto Raptors",
+      "home_abbr": "TOR",
+      "home_score": 108,
+      "winner": "Toronto Raptors",
+      "loser": "Houston Rockets",
+      "margin": 2,
+      "closeness": 5,
+      "rating": "Thriller",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cf"
+    },
+    {
+      "id": 21718313,
+      "datetime": "2026-12-20T21:00:00.000Z",
+      "date": "2026-12-20",
+      "away": "Phoenix Suns",
+      "away_abbr": "PHX",
+      "away_score": 105,
+      "home": "Memphis Grizzlies",
+      "home_abbr": "MEM",
+      "home_score": 96,
+      "winner": "Phoenix Suns",
+      "loser": "Memphis Grizzlies",
+      "margin": 9,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    }
+  ]
+}
