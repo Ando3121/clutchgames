@@ -1,0 +1,57 @@
+{
+  "sport": "nba",
+  "date": "2026-12-21",
+  "games": [
+    {
+      "id": 21718321,
+      "datetime": "2026-12-22T00:00:00.000Z",
+      "date": "2026-12-21",
+      "away": "Philadelphia 76ers",
+      "away_abbr": "PHI",
+      "away_score": 96,
+      "home": "Charlotte Hornets",
+      "home_abbr": "CHA",
+      "home_score": 107,
+      "winner": "Charlotte Hornets",
+      "loser": "Philadelphia 76ers",
+      "margin": 11,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    },
+    {
+      "id": 21718322,
+      "datetime": "2026-12-22T00:00:00.000Z",
+      "date": "2026-12-21",
+      "away": "New York Knicks",
+      "away_abbr": "NYK",
+      "away_score": 100,
+      "home": "Cleveland Cavaliers",
+      "home_abbr": "CLE",
+      "home_score": 107,
+      "winner": "Cleveland Cavaliers",
+      "loser": "New York Knicks",
+      "margin": 7,
+      "closeness": 4,
+      "rating": "Competitive",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cb"
+    },
+    {
+      "id": 21718324,
+      "datetime": "2026-12-22T00:00:00.000Z",
+      "date": "2026-12-21",
+      "away": "Sacramento Kings",
+      "away_abbr": "SAC",
+      "away_score": 103,
+      "home": "Orlando Magic",
+      "home_abbr": "ORL",
+      "home_score": 136,
+      "winner": "Orlando Magic",
+      "loser": "Sacramento Kings",
+      "margin": 33,
+      "closeness": 1,
+      "rating": "Blowout",
+      "dots": "\u25cf\u25cb\u25cb\u25cb\u25cb"
+    }
+  ]
+}
