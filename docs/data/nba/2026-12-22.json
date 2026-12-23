@@ -1,0 +1,57 @@
+{
+  "sport": "nba",
+  "date": "2026-12-22",
+  "games": [
+    {
+      "id": 21718332,
+      "datetime": "2026-12-23T00:00:00.000Z",
+      "date": "2026-12-22",
+      "away": "Toronto Raptors",
+      "away_abbr": "TOR",
+      "away_score": 102,
+      "home": "Washington Wizards",
+      "home_abbr": "WAS",
+      "home_score": 109,
+      "winner": "Washington Wizards",
+      "loser": "Toronto Raptors",
+      "margin": 7,
+      "closeness": 4,
+      "rating": "Competitive",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cb"
+    },
+    {
+      "id": 21718333,
+      "datetime": "2026-12-23T01:00:00.000Z",
+      "date": "2026-12-22",
+      "away": "Detroit Pistons",
+      "away_abbr": "DET",
+      "away_score": 127,
+      "home": "Oklahoma City Thunder",
+      "home_abbr": "OKC",
+      "home_score": 117,
+      "winner": "Detroit Pistons",
+      "loser": "Oklahoma City Thunder",
+      "margin": 10,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    },
+    {
+      "id": 21718334,
+      "datetime": "2026-12-23T03:30:00.000Z",
+      "date": "2026-12-22",
+      "away": "Dallas Mavericks",
+      "away_abbr": "DAL",
+      "away_score": 128,
+      "home": "Golden State Warriors",
+      "home_abbr": "GSW",
+      "home_score": 118,
+      "winner": "Dallas Mavericks",
+      "loser": "Golden State Warriors",
+      "margin": 10,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    }
+  ]
+}
