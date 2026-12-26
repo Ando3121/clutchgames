@@ -52,6 +52,40 @@
       "closeness": 2,
       "rating": "Not close",
       "dots": "\u25cf\u25cf\u25cb\u25cb\u25cb"
+    },
+    {
+      "id": 21717867,
+      "datetime": "2026-12-26T01:00:00.000Z",
+      "date": "2026-12-25",
+      "away": "Oklahoma City Thunder",
+      "away_abbr": "OKC",
+      "away_score": 114,
+      "home": "Minnesota Timberwolves",
+      "home_abbr": "MIN",
+      "home_score": 107,
+      "winner": "Oklahoma City Thunder",
+      "loser": "Minnesota Timberwolves",
+      "margin": 7,
+      "closeness": 4,
+      "rating": "Competitive",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cb"
+    },
+    {
+      "id": 21717868,
+      "datetime": "2026-12-26T03:30:00.000Z",
+      "date": "2026-12-25",
+      "away": "Denver Nuggets",
+      "away_abbr": "DEN",
+      "away_score": 116,
+      "home": "Golden State Warriors",
+      "home_abbr": "GSW",
+      "home_score": 108,
+      "winner": "Denver Nuggets",
+      "loser": "Golden State Warriors",
+      "margin": 8,
+      "closeness": 4,
+      "rating": "Competitive",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cb"
     }
   ]
 }
