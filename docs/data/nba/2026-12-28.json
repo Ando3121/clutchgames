@@ -1,0 +1,40 @@
+{
+  "sport": "nba",
+  "date": "2026-12-28",
+  "games": [
+    {
+      "id": 21718376,
+      "datetime": "2026-12-29T00:30:00.000Z",
+      "date": "2026-12-28",
+      "away": "New Orleans Pelicans",
+      "away_abbr": "NOP",
+      "away_score": 95,
+      "home": "Toronto Raptors",
+      "home_abbr": "TOR",
+      "home_score": 108,
+      "winner": "Toronto Raptors",
+      "loser": "New Orleans Pelicans",
+      "margin": 13,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    },
+    {
+      "id": 21718377,
+      "datetime": "2026-12-29T01:00:00.000Z",
+      "date": "2026-12-28",
+      "away": "Cleveland Cavaliers",
+      "away_abbr": "CLE",
+      "away_score": 120,
+      "home": "Boston Celtics",
+      "home_abbr": "BOS",
+      "home_score": 134,
+      "winner": "Boston Celtics",
+      "loser": "Cleveland Cavaliers",
+      "margin": 14,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    }
+  ]
+}
