@@ -35,6 +35,40 @@
       "closeness": 3,
       "rating": "Some drama",
       "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
+    },
+    {
+      "id": 21718378,
+      "datetime": "2026-12-29T02:00:00.000Z",
+      "date": "2026-12-28",
+      "away": "Golden State Warriors",
+      "away_abbr": "GSW",
+      "away_score": 107,
+      "home": "Phoenix Suns",
+      "home_abbr": "PHX",
+      "home_score": 110,
+      "winner": "Phoenix Suns",
+      "loser": "Golden State Warriors",
+      "margin": 3,
+      "closeness": 5,
+      "rating": "Thriller",
+      "dots": "\u25cf\u25cf\u25cf\u25cf\u25cf"
+    },
+    {
+      "id": 21718379,
+      "datetime": "2026-12-29T03:30:00.000Z",
+      "date": "2026-12-28",
+      "away": "Minnesota Timberwolves",
+      "away_abbr": "MIN",
+      "away_score": 113,
+      "home": "Denver Nuggets",
+      "home_abbr": "DEN",
+      "home_score": 101,
+      "winner": "Minnesota Timberwolves",
+      "loser": "Denver Nuggets",
+      "margin": 12,
+      "closeness": 3,
+      "rating": "Some drama",
+      "dots": "\u25cf\u25cf\u25cf\u25cb\u25cb"
     }
   ]
 }
