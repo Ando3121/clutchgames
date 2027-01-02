@@ -1,0 +1,23 @@
+{
+  "sport": "nba",
+  "date": "2027-01-01",
+  "games": [
+    {
+      "id": 21718407,
+      "datetime": "2027-01-01T22:00:00.000Z",
+      "date": "2027-01-01",
+      "away": "San Antonio Spurs",
+      "away_abbr": "SAS",
+      "away_score": 120,
+      "home": "Washington Wizards",
+      "home_abbr": "WAS",
+      "home_score": 101,
+      "winner": "San Antonio Spurs",
+      "loser": "Washington Wizards",
+      "margin": 19,
+      "closeness": 2,
+      "rating": "Not close",
+      "dots": "\u25cf\u25cf\u25cb\u25cb\u25cb"
+    }
+  ]
+}
